@@ -166,6 +166,9 @@ layout: default
               {% elsif section_title == 'Doctoral Advisement' %}
                 {% comment %} Use dynamic student data from _data/students.yml {% endcomment %}
                 {% include cv/doctoral_advisement_from_data.liquid %}
+              {% elsif section_title == 'Presentations' or section_title == 'Service and Organizations' %}
+                {% assign entries = section_entries %}
+                {% include cv/dated_entries.liquid %}
               {% elsif section_title == 'Skills' %}
                 {% assign entries = section_entries %}
                 {% include cv/skills.liquid %}

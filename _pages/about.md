@@ -10,8 +10,9 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Mendoza College of Business</p>
+    <p>Office 331H</p>
     <p>University of Notre Dame</p>
-    <p>Notre Dame, IN</p>
+    <p>Notre Dame, IN 46556, USA</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page

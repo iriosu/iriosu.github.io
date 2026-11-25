@@ -8,6 +8,8 @@ students:
     affiliation: "UTD"
     role: "Primary Advisor"
     start_year: "2023"
+    end_year: "2026"
+    first_placement: "IE"
 
   - name: "Abhijit Marar"
     photo: "abhijit_marar.jpeg"

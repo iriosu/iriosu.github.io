@@ -15,10 +15,10 @@ cv:
       username: pgmk7egAAAAJ
 
   address:
-    street: 800 W Campbell Road
-    city: Richardson
-    region: Texas
-    postalCode: "75080"
+    street: Mendoza College of Business, Office 331H, University of Notre Dame
+    city: Notre Dame
+    region: IN
+    postalCode: "46556"
     countryCode: US
 
   sections:
@@ -219,9 +219,10 @@ cv:
     # To update students, edit _data/students.yml
     Doctoral Advisement:
       - name: "Pramit Ghosh"
-        role: "PhD student (Primary Advisor)"
+        role: "Former PhD student (Primary Advisor)"
         start_date: "2023"
-        end_date: Present
+        end_date: "2026"
+        summary: "First placement: IE"
 
       - name: "Abhijit Marar"
         role: "PhD student (Primary Advisor)"
@@ -319,7 +320,7 @@ cv:
 
     Presentations:
       - year: "2026"
-        venues: "Yale - SOM (scheduled); MIT - Sloan (scheduled); NUS - Department of Analytics and Operations (scheduled); SMU - Singapur (scheduled); INSEAD - Singapur (scheduled)"
+        venues: "University of Notre Dame - Econ Micro-Theory Seminar (November 23); University of Michigan - Joint T&O and SBEE Seminar, Designing Effective Fundraising Campaigns (November 13); Yale - SOM; MIT - Sloan (scheduled); NUS - Department of Analytics and Operations (scheduled); SMU - Singapur (scheduled); INSEAD - Singapur (scheduled)"
 
       - year: "2025"
         venues: "ASSA; UCLA - Anderson; UT Dallas - Jindal; Universidad de Montevideo; BOC; M&SOM Conference; EC; Challenges in Digital Platforms Workshop, Chile; Universidad de Chile - DII; UT Austin - McCombs; Cornell Tech (guest-lecture); INFORMS Annual Meeting; U. of Notre Dame - Mendoza"
@@ -364,11 +365,11 @@ cv:
       - role: "PC Member EAAMO"
         date: "2024"
 
-      - role: "Reviewer for: Management Science, M&SOM, Operations Research, POMS, Mathematical Programming, International Economic Review, Mathematics of Operations Research, Nature - Cities, EC Conference, EAAMO Conference"
-        date: "2020-2025"
+      - role: "Reviewer for: American Economic Review (AER), INFORMS Journal on Computing, Management Science, M&SOM, Operations Research, POMS, Mathematical Programming, International Economic Review, Mathematics of Operations Research, Nature - Cities, EC Conference, EAAMO Conference"
+        date: "2020-2026"
 
-      - role: "Member: INFORMS, MSOM, POMS, ACM"
-        date: "2020-2025"
+      - role: "Member: American Economic Association (AEA), INFORMS, MSOM, POMS, ACM"
+        date: "2020-Present"
 
     Skills:
       - name: Programming

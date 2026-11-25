@@ -149,7 +149,7 @@
     {% assign proceedings = 'inproceedings,incollection' | split: ',' %}
     {% assign thesis = 'thesis,mastersthesis,phdthesis' | split: ',' %}
     {% if entry.type == 'article' %}
-      {% capture entrytype %}<em>{{ entry.journal }}</em>{% endcapture %}
+      {% capture entrytype %}<em>{{ entry.journal }}</em>{% if entry.volume %}, {{ entry.volume }}{% endif %}{% if entry.number %}({{ entry.number }}){% endif %}{% if entry.pages %}, {{ entry.pages }}{% endif %}{% endcapture %}
     {% elsif proceedings contains entry.type %}
       {% capture entrytype %}<em>In {{ entry.booktitle }}</em>{% endcapture %}
     {% elsif thesis contains entry.type %}
@@ -158,7 +158,9 @@
       {% capture entrytype %}{% endcapture %}
     {% endif %}
     {% assign entrymonth = '' %}
-    {% if entry.month %}
+    {% if entry.issue_date %}
+      {% capture entrymonth %}{{ " " }}{{ entry.issue_date }}{% endcapture %}
+    {% elsif entry.month %}
       {% capture entrymonth %}{{ " " }}{{ entry.month | capitalize }}{% endcapture %}
     {% endif %}
     {% assign entryyear = '' %}
@@ -177,12 +179,18 @@
     {% endif %}
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entrymonth != "" %}, {% endif %}{{ entrymonth }}{% endcapture %}
-    <div class="periodical">
-      {{ periodical | strip }}
-    </div>
-    <div class="periodical">
-      {{ entry.note | strip }}
-    </div>
+    {% unless entry.keywords contains 'under-review' %}
+      {% if entrytype_text != '' or entrymonth != '' %}
+        <div class="periodical">
+          {{ periodical | strip }}
+        </div>
+      {% endif %}
+    {% endunless %}
+    {% if entry.note %}
+      <div class="periodical">
+        {{ entry.note | strip }}
+      </div>
+    {% endif %}
 
     <!-- Award text -->
     {% if entry.award %}

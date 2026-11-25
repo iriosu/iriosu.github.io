@@ -210,7 +210,11 @@ I'm grateful to have worked with talented students on various research projects.
       <img src="{{ '/assets/coauthors/' | append: student.photo | relative_url }}" alt="{{ student.name }}" class="rounded-circle mb-2" style="width: 120px; height: 120px; object-fit: cover;">
     </a>
     <p class="mb-0"><strong>{{ student.name }}</strong></p>
-    <p class="small text-muted">PhD Student<br>{{ student.affiliation }}</p>
+    <p class="small text-muted mb-0">{% if student.end_year %}Former PhD Student{% else %}PhD Student{% endif %}<br>{{ student.affiliation }}</p>
+    <p class="small text-muted mb-0">{{ student.start_year }}–{{ student.end_year | default: 'Present' }}</p>
+    {% if student.first_placement %}
+    <p class="small text-muted">First placement: {{ student.first_placement }}</p>
+    {% endif %}
   </div>
   {% endfor %}
 </div>

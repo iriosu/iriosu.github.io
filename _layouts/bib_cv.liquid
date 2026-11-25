@@ -30,7 +30,7 @@
           {{ entry.title }}
         {% endif %}
       </div>
-      
+
       <!-- Authors -->
       {% if entry.author %}
         <div class="ml-1 ml-md-4" style="font-size: 0.9rem; color: var(--global-text-color-light); margin-top: 0.25rem;">
@@ -39,15 +39,21 @@
       {% endif %}
 
       <!-- Journal/Publisher -->
-      {% if entry.journal %}
-        <div class="ml-1 ml-md-4" style="font-size: 0.95rem; margin-top: 0.25rem;">
-          <em>{{ entry.journal }}</em>{% if entry.volume %}, {{ entry.volume }}{% endif %}{% if entry.number %}({{ entry.number }}){% endif %}{% if entry.pages %}, {{ entry.pages }}{% endif %}
-        </div>
-      {% elsif entry.booktitle %}
-        <div class="ml-1 ml-md-4" style="font-size: 0.95rem; margin-top: 0.25rem;">
-          <em>{{ entry.booktitle }}</em>
-        </div>
-      {% endif %}
+      {% unless entry.keywords contains 'under-review' %}
+        {% if entry.journal %}
+          <div class="ml-1 ml-md-4" style="font-size: 0.95rem; margin-top: 0.25rem;">
+            <em>{{ entry.journal }}</em>
+            {%- if entry.volume %}, {{ entry.volume }}{% endif -%}
+            {%- if entry.number %}({{ entry.number }}){% endif -%}
+            {%- if entry.pages %}, {{ entry.pages }}{% endif -%}
+            {%- if entry.issue_date %}, {{ entry.issue_date }}{% elsif entry.month %}, {{ entry.month | capitalize }}{% endif %}
+          </div>
+        {% elsif entry.booktitle %}
+          <div class="ml-1 ml-md-4" style="font-size: 0.95rem; margin-top: 0.25rem;">
+            <em>{{ entry.booktitle }}</em>
+          </div>
+        {% endif %}
+      {% endunless %}
 
       <!-- Note (for under review status) -->
       {% if entry.note %}
@@ -61,7 +67,8 @@
         <div class="ml-1 ml-md-4" style="font-size: 0.85rem; color: var(--global-theme-color); font-weight: 500; margin-top: 0.5rem;">
           {% assign awards = entry.award_name | split: '; ' %}
           {% for award in awards %}
-            <i class="fa-solid fa-trophy" style="margin-right: 0.3em;"></i>{{ award }}{% unless forloop.last %}<br>{% endunless %}
+            <i class="fa-solid fa-trophy" style="margin-right: 0.3em;"></i>{{ award -}}
+            {%- unless forloop.last %}<br>{% endunless %}
           {% endfor %}
         </div>
       {% endif %}
