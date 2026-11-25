@@ -471,7 +471,16 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/eaamo-2026-best-paper-award/";
-            },},{id: "projects-project-1",
+            },},{id: "news-i-presented-our-work-on-designing-effective-fundraising-campaigns-joint-with-pramit-ghosh-and-anyan-qi-at-the-joint-t-amp-amp-o-and-sbee-seminar-at-the-university-of-michigan",
+          title: 'I presented our work on Designing Effective Fundraising Campaigns, joint with Pramit Ghosh...',
+          description: "",
+          section: "News",},{id: "news-i-presented-at-the-econ-micro-theory-seminar-at-the-university-of-notre-dame",
+          title: 'I presented at the Econ Micro-Theory Seminar at the University of Notre Dame....',
+          description: "",
+          section: "News",},{id: "news-we-submitted-our-paper-broadening-access-narrowing-opportunity-school-choice-and-college-admissions-in-chile-joint-with-tomás-larroucau-and-abhijit-marar-to-the-american-economic-review",
+          title: 'We submitted our paper Broadening Access, Narrowing Opportunity: School Choice and College Admissions...',
+          description: "",
+          section: "News",},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
           section: "Projects",handler: () => {
