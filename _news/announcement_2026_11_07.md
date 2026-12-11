@@ -11,7 +11,9 @@ summary: >-
   Many thanks to the organizers for this recognition and for a wonderful conference in Munich.
 ---
 
-I am delighted to share that our paper, [Admission Policies with Exam Retakes: Efficiency–Equity Trade-offs in Multidimensional Scoring](/research/#rios2024retaking), co-authored with my PhD student [Rahul Sharma](https://jindal.utdallas.edu/phd-students/rahul-sharma), received the **Best Paper Award at ACM EAAMO 2026**. The conference took place on [November 5–7, 2026, at Ludwig-Maximilians-Universität München in Munich, Germany](https://conference2026.eaamo.org/).
+I am delighted to share that our paper, [Admission Policies with Exam Retakes: Efficiency–Equity Trade-offs in Multidimensional Scoring](/research/#rios2024retaking), co-authored with my PhD student [Rahul Sharma](https://mendoza.nd.edu/directory/rahul-sharma), received the **Best Paper Award at ACM EAAMO 2026**. The conference took place on [November 5–7, 2026, at Ludwig-Maximilians-Universität München in Munich, Germany](https://conference2026.eaamo.org/).
+
+The revised paper is now titled [Which Score Counts? Exam Retakes, Merit, and Equity in College Admissions](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6248078).
 
 Our paper studies how admissions policies account for repeated exam attempts and the resulting trade-offs between efficiency and equity. I am especially happy to share this recognition with Rahul and grateful for his hard work and collaboration.
 
