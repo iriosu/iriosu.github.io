@@ -22,6 +22,19 @@ nav_order: 2
 
 <div id="bibliography-list">
 {% bibliography %}
+
+<!-- Research-only entry: the shared bibliography also renders on the CV. -->
+<ol class="bibliography">
+  <li>
+    <div class="row">
+      <div id="which-schools-to-close" class="col-xs-10 col-sm-10 col-md-10 offset-md-2 mt-2 mt-md-0">
+        <div class="title">Which Schools to Close? Stable Assignment with Closure-Dependent Priorities</div>
+        <span class="badge badge-pill badge-secondary publication-category" data-category="working-paper">Working Paper</span>
+        <div class="author"><em>Ignacio Rios</em></div>
+      </div>
+    </div>
+  </li>
+</ol>
 </div>
 
 </div>
