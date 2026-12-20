@@ -477,7 +477,7 @@ ninja.data = [{
           section: "News",},{id: "news-i-presented-at-the-econ-micro-theory-seminar-at-the-university-of-notre-dame",
           title: 'I presented at the Econ Micro-Theory Seminar at the University of Notre Dame....',
           description: "",
-          section: "News",},{id: "news-we-submitted-our-paper-broadening-access-narrowing-opportunity-school-choice-and-college-admissions-in-chile-joint-with-tomás-larroucau-and-abhijit-marar-to-the-american-economic-review",
+          section: "News",},{id: "news-we-submitted-our-paper-broadening-access-narrowing-opportunity-school-choice-and-college-admissions-in-chile-joint-with-tomás-larroucau-and-abhijit-marar-to-the-journal-of-political-economy",
           title: 'We submitted our paper Broadening Access, Narrowing Opportunity: School Choice and College Admissions...',
           description: "",
           section: "News",},{id: "news-we-submitted-a-revised-version-of-designing-effective-fundraising-campaigns-the-role-of-incentives-and-solicitation-mechanisms-joint-with-pramit-ghosh-and-anyan-qi-to-manufacturing-amp-amp-service-operations-management",
