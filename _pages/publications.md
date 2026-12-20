@@ -28,7 +28,7 @@ nav_order: 2
   <li>
     <div class="row">
       <div id="which-schools-to-close" class="col-xs-10 col-sm-10 col-md-10 offset-md-2 mt-2 mt-md-0">
-        <div class="title">Which Schools to Close? Stable Assignment with Closure-Dependent Priorities</div>
+        <div class="title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7846661">Which Schools to Close? Stable Assignment with Closure-Dependent Priorities</a></div>
         <span class="badge badge-pill badge-secondary publication-category" data-category="working-paper">Working Paper</span>
         <div class="author"><em>Ignacio Rios</em></div>
       </div>
