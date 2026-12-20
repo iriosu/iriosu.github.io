@@ -27,7 +27,16 @@ nav_order: 2
 <ol class="bibliography">
   <li>
     <div class="row">
-      <div id="which-schools-to-close" class="col-xs-10 col-sm-10 col-md-10 offset-md-2 mt-2 mt-md-0">
+      <div class="col-xs-2 col-sm-2 col-md-2 text-center" style="min-width: 90px;">
+        <table class="table-cv">
+          <tbody>
+            <tr>
+              <td><span class="badge font-weight-bold info-color-dark text-uppercase align-middle" style="min-width: 75px;">2026</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="which-schools-to-close" class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
         <div class="title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7846661">Which Schools to Close? Stable Assignment with Closure-Dependent Priorities</a></div>
         <span class="badge badge-pill badge-secondary publication-category" data-category="working-paper">Working Paper</span>
         <div class="author"><em>Ignacio Rios</em></div>
